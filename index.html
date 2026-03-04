@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe (⌐■_■)</title>
+    <link rel = "stylesheet" href = "style.css">
+    
+</head>
+<body>
+    <div class = "msg-container hide">
+        <p id = "msg">Winner</p>
+        <button id = "newBtn">Play Again 🎮 </button>
+    </div>
+    <main>
+        <h1>Tic-Tac-Toe</h1>
+        <h2 id = "turn-info">Turn : O</h2>
+        <h3 id = "timer">Time left : 10</h3>
+        <div class="scoreboard">
+            <h2>🏆 Scoreboard</h2>
+            <table>
+                <tr>
+                    <th>Player</th>
+                    <th>Wins</th>
+                </tr>
+                <tr>
+                    <td class="x-score">X</td>
+                    <td id="xWins">0</td>
+                </tr>
+                <tr>
+                    <td class="o-score">O</td>
+                    <td id="oWins">0</td>
+                </tr>
+            </table>
+        </div>
+        <div class = "container">
+            <div class = "game">
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+                <button class = "box"></button>
+            </div>
+        </div>
+        <button id = "resetBtn">Reset Game 🔄️</button>
+    </main>
+
+    <script src = "first.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+*{
+    margin : 0;
+    border : 0;
+    padding : 0;
+}
+
+body {
+    background-color : #548687;
+    text-align : center;
+}
+
+.container {
+    height : 70vh;
+    display : flex;
+    flex-wrap : wrap;
+    align-items : center;
+    justify-content : center;
+}
+
+.game {
+    height : 60vmin;
+    width : 60vmin;
+    display : flex;
+    flex-wrap : wrap;
+    align-items : center;
+    justify-content : center;
+    gap : 1.5vmin;;
+}
+
+.box {
+    height : 18vmin;
+    width : 18vmin;
+    border-radius : 1rem;
+    border : none;
+    box-shadow : 0 0 1rem rgba(0, 0, 0, 0.1);
+    font-size : 8vmin;
+    color : #b0413e;
+    background-color : #ffffc7;
+    font-weight : bold;
+}
+
+#resetBtn {
+    padding : 1rem;
+    font-size : 1.25rem;
+    background-color : #191913;
+    color : white;
+    border-radius : 1rem;
+    border : none;
+    font-family :'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#newBtn {
+    padding : 1rem;
+    font-size : 1.25rem;
+    background-color : #191913;
+    color : white;
+    border-radius : 1rem;
+    border : none;
+    font-family :'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+}
+
+#msg {
+    color : #ffffc7;
+    font-size : 5vmin;
+}
+
+.msg-container {
+    height : 15vmin;
+}
+
+.hide {
+    display : none;
+}
+
+#timer {
+    margin: 1rem;
+    font-size: 1.2rem;
+    color: darkred;
+}
+
+#turn-info {
+    margin-top: 1rem;
+}
+
+.x {
+    color: #ff2fd1; /* sharp neon pink */
+    text-shadow:
+        0 0 3px #ff2fd1,
+        0 0 6px #ff2fd1;
+}
+
+.o {
+    color: #00f5ff; /* sharp neon cyan */
+    text-shadow:
+        0 0 3px #00f5ff,
+        0 0 6px #00f5ff;
+}
+
+.scoreboard {
+    margin: 20px auto;
+    width: 250px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.scoreboard h2 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #111;
+    color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #222;
+    padding: 10px;
+    font-size: 18px;
+}
+
+td {
+    padding: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+tr:nth-child(2) td {
+    border-bottom: 1px solid #333;
+}
+
+.x-score {
+    color: #ff2fd1;
+}
+
+.o-score {
+    color: #00f5ff;
+}
+
+/* Sharp neon for X and O */
+.neon {
+    font-weight: bold;
+    font-size: 3rem;
+    color: currentColor;   /* will inherit the X or O color */
+    text-shadow:
+        0 0 1px currentColor,   /* sharp outline */
+        0 0 3px currentColor;   /* small outer glow */
+    transition: all 0.2s ease;
+}
+
+/* X and O different colors */
+.x.neon {
+    color: #ff2d2d;           /* bright red */
+    text-shadow: 0 0 1px #ff2d2d, 0 0 3px #ff2d2d;
+}
+
+.o.neon {
+    color: #00ffff;           /* cyan */
+    text-shadow: 0 0 1px #00ffff, 0 0 3px #00ffff;
+}
